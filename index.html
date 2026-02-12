@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhabbat Ki Mulakat</title>
+
+<!-- Elegant font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Lucida Calligraphy;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fbc2eb, #fcd5ce);
+    overflow: hidden;
+}
+
+#openBtn {
+    padding: 18px 35px;
+    font-size: 20px;
+    background: #b5838d;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: Lucida Calligraphy;
+}
+
+#openBtn:hover {
+    background: #6d6875;
+    transform: scale(1.05);
+}
+
+.invitation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+    display: none;
+    text-align: center;
+    padding: 60px 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.invitation h1 {
+    font-size: 42px;
+    color: #b5838d;
+    font-family: Lucida Calligraphy;
+}
+
+.invitation p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #444;
+    font-family: Lucida Calligraphy;
+}
+
+.buttons {
+    margin-top: 40px;
+}
+
+.buttons button {
+    margin: 10px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: #b5838d;
+    color: white;
+    transition: 0.3s;
+    font-family: Lucida Calligraphy;
+}
+
+.buttons button:hover {
+    background: #6d6875;
+    transform: scale(1.05);
+}
+
+.letter, .messageForm, .photos {
+    display: none;
+    margin-top: 40px;
+    padding: 40px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 25px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    text-align: left;
+    font-family: Lucida Calligraphy;
+}
+
+.messageForm input, .messageForm textarea {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-family: Lucida Calligraphy;
+    font-size: 16px;
+}
+
+.success{
+    color: #b5838d;
+    margin-top:15px;
+    display:none;
+    font-weight: 500;
+}
+
+.photos img {
+    width: 50%;
+    height: 600px;
+    margin: 10px 0;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.photos img:hover {
+    transform: scale(1.05);
+}
+
+.letter button, .messageForm button, .photos button {
+    background: linear-gradient(135deg,#b5838d,#6d6875);
+    color: white;
+    border-radius: 35px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-family: Lucida Calligraphy;
+}
+
+.letter button:hover, .messageForm button:hover, .photos button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<button id="openBtn">Nisar, Click Here 💖</button>
+
+<div class="invitation" id="invitePage">
+
+<h1> <br><br><br> A Beautiful Meeting Awaits ✨</h1>
+
+<p>
+    This is not just a meeting…  
+    It is a moment written in destiny,  
+    a chapter of emotions waiting to unfold.  
+    Join me for this unforgettable Muhabbat Ki Mulakat 💕
+</p>
+
+<div class="buttons">
+    <button onclick="showPhotos()">Old Memories</button>
+    <button onclick="showLetter()">View Details</button>
+    <button id="sendBtn">Send a Message</button>
+    <button onclick="closeInvite()">Close</button>
+</div>
+
+<!-- Letter Section -->
+<div class="letter" id="letterBox">
+    <h2 style="color:#b5838d;">A Letter From the Heart 💌</h2>
+    <p>
+        My Dear,<br><br>
+        There are moments in life that feel ordinary,
+        and then there are moments that quietly change everything.
+        This meeting is not just about time or place —
+        it is about two hearts choosing to understand each other a little deeper.
+        <br><br>
+        In a world full of noise, I found comfort in your presence.
+        In simple conversations, I found meaning.
+        And in your smile, I found a reason to believe
+        that some connections are truly special.
+        <br><br>
+        This invitation is not just a request to meet —
+        it is an invitation to create a memory,
+        to share laughter,
+        to exchange unspoken feelings,
+        and to let our hearts speak freely.
+        <br><br>
+        I look forward to this beautiful moment,
+        where time slows down,
+        and the world feels just right.
+        <br><br>
+        With warmth and sincerity,
+        💖
+        <br><br>
+        Date of Arrival 💖<br> 16 February 2026<br>
+Day: Monday<br>
+Time: Morning<br>
+
+✨ Looking forward to this beautiful morning meeting.
+<br><br>From: Mustaqeem 💖
+    </p>
+    <button onclick="closeLetter()">Close Letter</button>
+</div>
+
+<!-- Message Form -->
+<div class="messageForm" id="formBox">
+    <h2>Send Your Message 💖</h2>
+    <input type="text" id="name" placeholder="Your Name">
+    <textarea id="message" placeholder="Write your message..."></textarea>
+    <button onclick="sendMessage()">Send</button>
+    <button onclick="closeForm()">Close</button>
+    <div class="success" id="successMsg">Your message has been sent successfully 💕</div>
+</div>
+
+<!-- Photos Section -->
+<div class="photos" id="photosBox">
+    <h2>Our Old Memories 📸</h2>
+    <img src="1.JPEG" alt="Memory 1">
+    <img src="2.JPEG" alt="Memory 2">
+    <img src="3.JPEG" alt="Memory 3">
+    <img src="4.JPEG" alt="Memory 4">
+    <img src="5.JPEG" alt="Memory 5">
+    <img src="6.JPEG" alt="Memory 6">
+    <br><br>
+    <button onclick="closePhotos()">Close Memories</button>
+</div>
+
+</div>
+
+<script>
+document.getElementById("openBtn").addEventListener("click", function(){
+    this.style.display="none";
+    document.getElementById("invitePage").style.display="block";
+});
+
+function showLetter(){ document.getElementById("letterBox").style.display="block"; }
+function closeLetter(){ document.getElementById("letterBox").style.display="none"; }
+
+document.getElementById("sendBtn").addEventListener("click", function(){
+    document.getElementById("formBox").style.display="block";
+});
+
+function closeForm(){
+    document.getElementById("formBox").style.display="none";
+    document.getElementById("successMsg").style.display="none";
+}
+
+function sendMessage(){
+    document.getElementById("successMsg").style.display="block";
+}
+
+function showPhotos(){ document.getElementById("photosBox").style.display="block"; }
+function closePhotos(){ document.getElementById("photosBox").style.display="none"; }
+
+function closeInvite(){
+    document.getElementById("invitePage").style.display="none";
+    document.getElementById("openBtn").style.display="block";
+}
+</script>
+
+</body>
+</html>
